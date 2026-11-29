@@ -1,0 +1,9 @@
+run,time,image,label,confidence
+1,2026-11-29T16:28:43,Real Test.png,Village,0.9825
+2,2026-11-29T16:30:14,Real Test.png,Village,0.9537
+3,2026-11-29T16:31:59,Real Test.png,Village,0.9582
+4,2026-11-29T16:32:59,Real Test.png,Village,0.9497
+5,2026-11-29T16:33:37,Real Test.png,Village,0.8699
+6,2026-11-29T16:34:13,Real Test.png,Village,0.7031
+7,2026-11-29T16:35:05,Real Test.png,Village,0.9744
+8,2026-11-29T16:35:49,Real Test.png,Village,0.9603

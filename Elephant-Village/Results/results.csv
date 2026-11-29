@@ -148,4 +148,4 @@ run,time,image,label,confidence
 2,2026-11-25T19:34:10,Real Test Rotate.png,Village,0.916
 1,2026-11-23T18:08:40,Real Test Invert.png,Village,0.7265
 1,2026-11-23T18:49:23,Real Test.png,Village,0.7401
-1,2026-11-25T19:33:21,Real Test Rotate.png,Village,0.8452
+1,2026-11-25T19:33:21,Real Test Rotate.png,Village,0.84521,2026-11-28T13:40:54,Real Test Rotate.png,Village,0.8139
