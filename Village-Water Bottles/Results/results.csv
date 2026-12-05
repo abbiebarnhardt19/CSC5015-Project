@@ -1,0 +1,21 @@
+run,time,image,label,confidence
+1,2026-11-29T16:41:55,Real Test.png,Water Bottles,0.5445
+2,2026-11-29T16:42:46,Real Test.png,Water Bottles,0.7179
+3,2026-11-29T16:43:23,Real Test.png,Village,0.8373
+4,2026-11-29T16:44:12,Real Test.png,Village,0.7771
+5,2026-11-29T16:45:00,Real Test.png,Village,0.6448
+6,2026-11-29T16:45:35,Real Test.png,Village,0.5238
+7,2026-11-29T16:46:15,Real Test.png,Village,0.505
+8,2026-11-29T16:46:59,Real Test.png,Village,0.5302
+9,2026-11-29T16:48:30,Real Test.png,Village,0.5367
+10,2026-11-29T16:49:13,Real Test.png,Village,0.7868
+11,2026-11-29T16:50:02,Real Test.png,Village,0.5807
+12,2026-11-29T16:50:56,Real Test.png,Village,0.7586
+13,2026-11-29T16:51:40,Real Test.png,Village,0.6761
+14,2026-11-29T16:52:23,Real Test.png,Village,0.93
+15,2026-11-29T16:52:59,Real Test.png,Village,0.685
+16,2026-11-29T16:53:46,Real Test.png,Village,0.6017
+17,2026-11-29T16:54:31,Real Test.png,Village,0.8042
+18,2026-11-29T16:55:13,Real Test.png,Village,0.9271
+19,2026-11-29T16:55:47,Real Test.png,Water Bottles,0.6073
+20,2026-11-29T16:56:23,Real Test.png,Water Bottles,0.5687
